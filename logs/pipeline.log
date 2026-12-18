@@ -1,0 +1,16 @@
+2026-12-18 23:50:26,531 WARNING day=2026-11-03 page=1 attempt=1 status=503, wait 1.02s
+2026-12-18 23:50:29,597 INFO day=2026-11-03 page=1 attempt=2 status=200
+2026-12-18 23:50:31,646 WARNING day=2026-11-03 page=2 attempt=1 status=429, wait 2.42s
+2026-12-18 23:50:36,121 INFO day=2026-11-03 page=2 attempt=2 status=200
+2026-12-18 23:50:38,162 WARNING day=2026-11-03 page=3 attempt=1 status=503, wait 1.48s
+2026-12-18 23:50:41,704 INFO day=2026-11-03 page=3 attempt=2 status=200
+2026-12-18 23:50:43,769 WARNING day=2026-11-03 page=4 attempt=1 status=503, wait 1.97s
+2026-12-18 23:50:47,822 WARNING day=2026-11-03 page=4 attempt=2 status=503, wait 2.99s
+2026-12-18 23:50:52,887 INFO day=2026-11-03 page=4 attempt=3 status=200
+2026-12-18 23:50:54,946 INFO day=2026-11-03 page=5 attempt=1 status=200
+2026-12-18 23:50:57,003 INFO day=2026-11-03 page=6 attempt=1 status=200
+2026-12-18 23:50:59,078 INFO day=2026-11-03 page=7 attempt=1 status=200
+2026-12-18 23:51:01,137 INFO day=2026-11-03 page=8 attempt=1 status=200
+2026-12-18 23:51:03,198 INFO day=2026-11-03 page=9 attempt=1 status=200
+2026-12-18 23:51:03,198 INFO day=2026-11-03 extract bitdi: 144 sətir
+2026-12-18 23:51:03,198 INFO STATS {'requests': 14, '429': 1, '503': 4, 'retries': 5, 'max_wait': 2.993230605701325}
