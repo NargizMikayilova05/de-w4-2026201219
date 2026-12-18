@@ -1,0 +1,4 @@
+venv/
+bronze/
+*.duckdb
+__pycache__/
