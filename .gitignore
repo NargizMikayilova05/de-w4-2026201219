@@ -2,3 +2,5 @@ venv/
 bronze/
 *.duckdb
 __pycache__/
+silver/
+gold/
