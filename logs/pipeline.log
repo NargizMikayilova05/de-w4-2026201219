@@ -14,3 +14,115 @@
 2026-12-18 23:51:03,198 INFO day=2026-11-03 page=9 attempt=1 status=200
 2026-12-18 23:51:03,198 INFO day=2026-11-03 extract bitdi: 144 sətir
 2026-12-18 23:51:03,198 INFO STATS {'requests': 14, '429': 1, '503': 4, 'retries': 5, 'max_wait': 2.993230605701325}
+2026-12-18 23:56:26,095 INFO day=2026-11-03 silver: 144 sətir -> silver\2026-11-03\readings.parquet
+2026-12-18 23:56:26,127 INFO day=2026-11-03 gold: 6 sətir -> gold\2026-11-03\gold.parquet
+2026-12-18 23:59:25,125 INFO day=2026-11-03 load bitdi, cədvəldə cəmi 6 sətir
+2026-12-18 23:59:36,361 INFO day=2026-11-03 load bitdi, cədvəldə cəmi 6 sətir
+2026-12-19 00:02:59,306 INFO day=2026-11-01 page=1 attempt=1 status=200
+2026-12-19 00:03:01,367 WARNING day=2026-11-01 page=2 attempt=1 status=429, wait 2.52s
+2026-12-19 00:03:05,925 WARNING day=2026-11-01 page=2 attempt=2 status=503, wait 2.08s
+2026-12-19 00:03:10,058 INFO day=2026-11-01 page=2 attempt=3 status=200
+2026-12-19 00:03:12,123 INFO day=2026-11-01 page=3 attempt=1 status=200
+2026-12-19 00:03:14,204 INFO day=2026-11-01 page=4 attempt=1 status=200
+2026-12-19 00:03:16,253 INFO day=2026-11-01 page=5 attempt=1 status=200
+2026-12-19 00:03:18,303 INFO day=2026-11-01 page=6 attempt=1 status=200
+2026-12-19 00:03:20,373 INFO day=2026-11-01 page=7 attempt=1 status=200
+2026-12-19 00:03:22,433 INFO day=2026-11-01 page=8 attempt=1 status=200
+2026-12-19 00:03:24,496 INFO day=2026-11-01 page=9 attempt=1 status=200
+2026-12-19 00:03:24,497 INFO day=2026-11-01 extract bitdi: 144 sətir
+2026-12-19 00:03:24,594 INFO day=2026-11-01 silver: 144 sətir -> silver\2026-11-01\readings.parquet
+2026-12-19 00:03:24,605 INFO day=2026-11-01 gold: 6 sətir -> gold\2026-11-01\gold.parquet
+2026-12-19 00:03:24,680 INFO day=2026-11-01 load bitdi, cədvəldə cəmi 12 sətir
+2026-12-19 00:03:26,742 WARNING day=2026-11-02 page=1 attempt=1 status=503, wait 1.94s
+2026-12-19 00:03:30,742 INFO day=2026-11-02 page=1 attempt=2 status=200
+2026-12-19 00:03:32,803 INFO day=2026-11-02 page=2 attempt=1 status=200
+2026-12-19 00:03:34,870 WARNING day=2026-11-02 page=3 attempt=1 status=503, wait 1.20s
+2026-12-19 00:03:38,135 INFO day=2026-11-02 page=3 attempt=2 status=200
+2026-12-19 00:03:40,178 WARNING day=2026-11-02 page=4 attempt=1 status=429, wait 2.81s
+2026-12-19 00:03:45,066 INFO day=2026-11-02 page=4 attempt=2 status=200
+2026-12-19 00:03:47,125 INFO day=2026-11-02 page=5 attempt=1 status=200
+2026-12-19 00:03:49,173 WARNING day=2026-11-02 page=6 attempt=1 status=503, wait 1.82s
+2026-12-19 00:03:53,037 INFO day=2026-11-02 page=6 attempt=2 status=200
+2026-12-19 00:03:55,085 INFO day=2026-11-02 page=7 attempt=1 status=200
+2026-12-19 00:03:57,120 INFO day=2026-11-02 page=8 attempt=1 status=200
+2026-12-19 00:03:59,171 INFO day=2026-11-02 page=9 attempt=1 status=200
+2026-12-19 00:03:59,172 INFO day=2026-11-02 extract bitdi: 144 sətir
+2026-12-19 00:03:59,311 INFO day=2026-11-02 silver: 144 sətir -> silver\2026-11-02\readings.parquet
+2026-12-19 00:03:59,345 INFO day=2026-11-02 gold: 6 sətir -> gold\2026-11-02\gold.parquet
+2026-12-19 00:03:59,505 INFO day=2026-11-02 load bitdi, cədvəldə cəmi 18 sətir
+2026-12-19 00:04:01,604 INFO day=2026-11-03 page=1 attempt=1 status=200
+2026-12-19 00:04:03,684 INFO day=2026-11-03 page=2 attempt=1 status=200
+2026-12-19 00:04:05,755 INFO day=2026-11-03 page=3 attempt=1 status=200
+2026-12-19 00:04:07,806 INFO day=2026-11-03 page=4 attempt=1 status=200
+2026-12-19 00:04:09,858 WARNING day=2026-11-03 page=5 attempt=1 status=503, wait 1.97s
+2026-12-19 00:04:13,864 INFO day=2026-11-03 page=5 attempt=2 status=200
+2026-12-19 00:04:15,925 INFO day=2026-11-03 page=6 attempt=1 status=200
+2026-12-19 00:04:17,985 INFO day=2026-11-03 page=7 attempt=1 status=200
+2026-12-19 00:04:20,033 INFO day=2026-11-03 page=8 attempt=1 status=200
+2026-12-19 00:04:22,083 INFO day=2026-11-03 page=9 attempt=1 status=200
+2026-12-19 00:04:22,084 INFO day=2026-11-03 extract bitdi: 144 sətir
+2026-12-19 00:04:22,100 INFO day=2026-11-03 silver: 144 sətir -> silver\2026-11-03\readings.parquet
+2026-12-19 00:04:22,112 INFO day=2026-11-03 gold: 6 sətir -> gold\2026-11-03\gold.parquet
+2026-12-19 00:04:22,153 INFO day=2026-11-03 load bitdi, cədvəldə cəmi 18 sətir
+2026-12-19 00:04:24,221 INFO day=2026-11-04 page=1 attempt=1 status=200
+2026-12-19 00:04:26,295 INFO day=2026-11-04 page=2 attempt=1 status=200
+2026-12-19 00:04:28,380 INFO day=2026-11-04 page=3 attempt=1 status=200
+2026-12-19 00:04:30,430 INFO day=2026-11-04 page=4 attempt=1 status=200
+2026-12-19 00:04:32,495 INFO day=2026-11-04 page=5 attempt=1 status=200
+2026-12-19 00:04:34,559 WARNING day=2026-11-04 page=6 attempt=1 status=429, wait 2.56s
+2026-12-19 00:04:39,173 INFO day=2026-11-04 page=6 attempt=2 status=200
+2026-12-19 00:04:41,229 WARNING day=2026-11-04 page=7 attempt=1 status=503, wait 1.85s
+2026-12-19 00:04:45,129 INFO day=2026-11-04 page=7 attempt=2 status=200
+2026-12-19 00:04:47,183 INFO day=2026-11-04 page=8 attempt=1 status=200
+2026-12-19 00:04:49,247 INFO day=2026-11-04 page=9 attempt=1 status=200
+2026-12-19 00:04:49,247 INFO day=2026-11-04 extract bitdi: 144 sətir
+2026-12-19 00:04:49,346 INFO day=2026-11-04 silver: 144 sətir -> silver\2026-11-04\readings.parquet
+2026-12-19 00:04:49,358 INFO day=2026-11-04 gold: 6 sətir -> gold\2026-11-04\gold.parquet
+2026-12-19 00:04:49,422 INFO day=2026-11-04 load bitdi, cədvəldə cəmi 24 sətir
+2026-12-19 00:04:51,500 INFO day=2026-11-05 page=1 attempt=1 status=200
+2026-12-19 00:04:53,563 INFO day=2026-11-05 page=2 attempt=1 status=200
+2026-12-19 00:04:55,629 WARNING day=2026-11-05 page=3 attempt=1 status=503, wait 1.57s
+2026-12-19 00:04:59,253 INFO day=2026-11-05 page=3 attempt=2 status=200
+2026-12-19 00:05:01,307 INFO day=2026-11-05 page=4 attempt=1 status=200
+2026-12-19 00:05:03,367 WARNING day=2026-11-05 page=5 attempt=1 status=429, wait 2.31s
+2026-12-19 00:05:07,750 INFO day=2026-11-05 page=5 attempt=2 status=200
+2026-12-19 00:05:09,816 INFO day=2026-11-05 page=6 attempt=1 status=200
+2026-12-19 00:05:11,876 INFO day=2026-11-05 page=7 attempt=1 status=200
+2026-12-19 00:05:13,919 INFO day=2026-11-05 page=8 attempt=1 status=200
+2026-12-19 00:05:15,952 INFO day=2026-11-05 page=9 attempt=1 status=200
+2026-12-19 00:05:15,953 INFO day=2026-11-05 extract bitdi: 144 sətir
+2026-12-19 00:05:16,131 INFO day=2026-11-05 silver: 144 sətir -> silver\2026-11-05\readings.parquet
+2026-12-19 00:05:16,173 INFO day=2026-11-05 gold: 6 sətir -> gold\2026-11-05\gold.parquet
+2026-12-19 00:05:16,323 INFO day=2026-11-05 load bitdi, cədvəldə cəmi 30 sətir
+2026-12-19 00:05:18,414 INFO day=2026-11-06 page=1 attempt=1 status=200
+2026-12-19 00:05:20,452 INFO day=2026-11-06 page=2 attempt=1 status=200
+2026-12-19 00:05:22,489 WARNING day=2026-11-06 page=3 attempt=1 status=503, wait 1.99s
+2026-12-19 00:05:26,545 INFO day=2026-11-06 page=3 attempt=2 status=200
+2026-12-19 00:05:28,619 WARNING day=2026-11-06 page=4 attempt=1 status=503, wait 1.72s
+2026-12-19 00:05:32,377 INFO day=2026-11-06 page=4 attempt=2 status=200
+2026-12-19 00:05:34,421 INFO day=2026-11-06 page=5 attempt=1 status=200
+2026-12-19 00:05:36,459 INFO day=2026-11-06 page=6 attempt=1 status=200
+2026-12-19 00:05:38,518 INFO day=2026-11-06 page=7 attempt=1 status=200
+2026-12-19 00:05:40,565 INFO day=2026-11-06 page=8 attempt=1 status=200
+2026-12-19 00:05:42,604 INFO day=2026-11-06 page=9 attempt=1 status=200
+2026-12-19 00:05:42,605 INFO day=2026-11-06 extract bitdi: 144 sətir
+2026-12-19 00:05:42,789 INFO day=2026-11-06 silver: 144 sətir -> silver\2026-11-06\readings.parquet
+2026-12-19 00:05:42,828 INFO day=2026-11-06 gold: 6 sətir -> gold\2026-11-06\gold.parquet
+2026-12-19 00:05:42,988 INFO day=2026-11-06 load bitdi, cədvəldə cəmi 36 sətir
+2026-12-19 00:05:45,055 INFO day=2026-11-07 page=1 attempt=1 status=200
+2026-12-19 00:05:47,098 WARNING day=2026-11-07 page=2 attempt=1 status=503, wait 1.98s
+2026-12-19 00:05:51,122 INFO day=2026-11-07 page=2 attempt=2 status=200
+2026-12-19 00:05:53,168 INFO day=2026-11-07 page=3 attempt=1 status=200
+2026-12-19 00:05:55,222 WARNING day=2026-11-07 page=4 attempt=1 status=429, wait 2.23s
+2026-12-19 00:05:59,482 INFO day=2026-11-07 page=4 attempt=2 status=200
+2026-12-19 00:06:01,555 INFO day=2026-11-07 page=5 attempt=1 status=200
+2026-12-19 00:06:03,596 INFO day=2026-11-07 page=6 attempt=1 status=200
+2026-12-19 00:06:05,649 INFO day=2026-11-07 page=7 attempt=1 status=200
+2026-12-19 00:06:07,694 INFO day=2026-11-07 page=8 attempt=1 status=200
+2026-12-19 00:06:09,746 WARNING day=2026-11-07 page=9 attempt=1 status=503, wait 1.17s
+2026-12-19 00:06:12,979 INFO day=2026-11-07 page=9 attempt=2 status=200
+2026-12-19 00:06:12,980 INFO day=2026-11-07 extract bitdi: 144 sətir
+2026-12-19 00:06:13,082 INFO day=2026-11-07 silver: 144 sətir -> silver\2026-11-07\readings.parquet
+2026-12-19 00:06:13,094 INFO day=2026-11-07 gold: 6 sətir -> gold\2026-11-07\gold.parquet
+2026-12-19 00:06:13,150 INFO day=2026-11-07 load bitdi, cədvəldə cəmi 42 sətir
+2026-12-19 00:06:13,167 INFO FINAL STATS {'requests': 79, '429': 5, '503': 11, 'retries': 16, 'max_wait': 2.814263067516297}
